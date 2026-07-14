@@ -215,23 +215,9 @@ Contributions are welcome! Feel free to:
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
 
-**Shiva Prasad K**
-- GitHub: [@Shivv09288](https://github.com/Shivv09288)
-- Email: shivv9341@gmail.com
 
-## 🙏 Acknowledgments
-
-- OpenCV community for computer vision libraries
-- Dlib for face and eye detection
-- MediaPipe for alternative detection models
-- All contributors and testers
-
-## 📞 Support
-
-For support, email shivv9341@gmail.com or open an issue on GitHub.
 
 ---
 
-**Made with ❤️ by Shiva Prasad K**
+**Made with ❤️ by PRIYA**
